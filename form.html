@@ -8,22 +8,31 @@
 
 </head>
 <body>
-<!-- <form action="" method="post"> Connect to formspree.io-->
+<form action="https://formspree.io/f/xlgpzodg" method="post">
         <fieldset>
             <legend>Form</legend>
             <label for="first-name">First Name:</label>
-            <input type="text" id="first-name"  required>
+            <input type="text" id="first-name" name="first-name" required>
 
             <label for="last-name">Last Name:</label>
-            <input type="text"  name="last-name" required>
+            <input type="text" id="last-name" name="last-name" required>
 
             <label for="program">Program: </label>
             <input type="text" id="program" name="program">
 
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+
+            <label for="number">Number</label>
+            <input type="number" id="number" name="number">
+
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date">
+
             <div class="radio-group">
                 <p>Available Time for Picking Up Grocery:</p>
                 <input type="radio" id="morning" name="available-time" value="morning">
-                <label>Morning</label>
+                <label for="morning">Morning</label>
 
                 <input type="radio" id="afternoon" name="available-time" value="afternoon">
                 <label for="afternoon">Afternoon</label>
